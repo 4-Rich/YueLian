@@ -1,4 +1,4 @@
-/* 约练 · 数据层：localStorage 持久化 */
+/* 约练数据层：localStorage 持久化 */
 (function () {
   const KEY = 'yuelian_db_v2';
 
