@@ -1,4 +1,4 @@
-/* 约练 · 应用逻辑 */
+/*约练应用逻辑*/
 (function () {
   const app = document.getElementById('app');
   const toastEl = document.getElementById('toast');
@@ -23,7 +23,7 @@
     return out;
   }
 
-  /* ---------- 渲染各页面 ---------- */
+  /*渲染各页面*/
   function home() {
     const db=Store.get();
     const hot=db.coaches.slice().sort((a,b)=>b.rating-a.rating).slice(0,3);
@@ -296,7 +296,7 @@
     });
   }
 
-  /* ---------- 路由 ---------- */
+  /*路由*/
   function refreshHeader(){
     const u=user();
     const actions=document.getElementById('headerActions');
